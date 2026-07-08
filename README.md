@@ -1,16 +1,82 @@
-## Hi there 👋
+# Hi there 👋 I'm Ujwala Kusma
 
-<!--
-**U0426jwala/U0426jwala** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 AI Engineer | Computer Vision | Machine Learning | Generative AI
 
-Here are some ideas to get you started:
+I'm passionate about building AI-powered applications using Python, Computer Vision, Deep Learning, and Large Language Models.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💼 Currently Working On
+
+- 🚗 Vehicle Damage Detection
+- 🤖 AI Agents
+- 👁️ Computer Vision
+- 📄 OCR Document Processing
+- 📧 Email Automation
+- ☁️ AWS Cloud AI
+
+---
+
+## 🛠 Tech Stack
+
+### Languages
+- Python
+- SQL
+
+### AI & Machine Learning
+- Machine Learning
+- Deep Learning
+- Computer Vision
+- YOLO
+- OpenCV
+- Roboflow
+- OpenAI API
+- OCR
+
+### Backend
+
+- FastAPI
+- Flask
+- REST APIs
+
+### Cloud & DevOps
+
+- AWS
+- Docker
+- Git
+- GitHub
+- Linux
+
+---
+
+## 📌 Featured Projects
+
+🚗 Vehicle Damage Detection
+
+📄 OCR Property Verification System
+
+📧 Email Automation Platform
+
+🤖 AI Agent Projects
+
+📊 Excel Processor API
+
+📈 Marketing Analysis Platform
+
+---
+
+## 🌱 Currently Learning
+
+- MLOps
+- AI Agents
+- RAG
+- Vision Language Models
+- Cloud AI
+
+---
+
+## 📫 Connect with Me
+
+💼 LinkedIn:
+https://linkedin.com/in/ujwala-kusma-77748a246
+
+💻 GitHub:
+https://github.com/U0426jwala
